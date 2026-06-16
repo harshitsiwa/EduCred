@@ -1,6 +1,6 @@
 ## About the Project
 
-**StudyVault** is a web-based student loan marketplace designed to create a secure and transparent ecosystem for education financing. The platform brings together **students seeking educational loans** and **lenders willing to provide financial assistance** on a single digital platform.
+**CredNest** is a web-based student loan marketplace designed to create a secure and transparent ecosystem for education financing. The platform brings together **students seeking educational loans** and **lenders willing to provide financial assistance** on a single digital platform.
 
 The primary objective of StudyVault is to reduce loan fraud through multiple layers of digital identity verification and AI-assisted trust evaluation.
 
@@ -76,7 +76,7 @@ The current version is a frontend prototype. Planned future enhancements include
 ## Project Structure
 
 ```
-StudyVault/
+CredNest/
 ├── index.html
 ├── login.html
 ├── signup.html
@@ -120,7 +120,7 @@ This repository currently contains the frontend implementation of StudyVault. Ba
 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/StudyVault.git
+git clone https://github.com/yourusername/CredNest.git
 ```
 
 2. Open the project folder.
